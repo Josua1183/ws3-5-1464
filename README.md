@@ -1,5 +1,7 @@
 # Improved lower bound for `WS_3(5)`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25870020.svg)](https://doi.org/10.5281/zenodo.25870020)
+
 This release contains a verified five-coloring of `1..1463`, proving the lower
 bound `WS_3(5) >= 1464`. It establishes a lower bound, not the exact value of
 `WS_3(5)`.
