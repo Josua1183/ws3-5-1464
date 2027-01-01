@@ -1,0 +1,7 @@
+/build/
+*.o
+*.out
+.idea/
+__pycache__/
+*.cnf
+*.cnf.*

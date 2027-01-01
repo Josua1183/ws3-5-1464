@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Improved Lower Bound for the 5-Color 3-Summand Weak Schur Number: WS_3(5) >= 1464"
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+authors:
+  - family-names: Körner
+    given-names: Josua
